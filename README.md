@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/3c62393f-5d82-4c7b-8543-0c3c0938f052
 
 - YouTube player button to fill your ultrawide screen with the video
 - Toolbar popup to choose Crop or Stretch and turn it on or off
-- Keyboard shortcut (`Alt+Shift+F`) to turn it on or off, rebindable in your browser's extension shortcuts
+- Keyboard shortcut (`Ctrl+Shift+F`, or `⌘⇧F` on macOS) to turn it on or off, rebindable in your browser's extension shortcuts
 - Global persistent on/off state and mode across videos, refreshes, and navigation
 - Works with YouTube's single-page navigation
 - Works in theater mode and fullscreen
@@ -118,7 +118,7 @@ It just zooms or stretches the video that's already playing, so it doesn't chang
 <details>
 <summary><strong>What's the toolbar icon for?</strong></summary>
 
-Clicking Fullorama's icon in your browser toolbar lets you choose Crop or Stretch and turn it on or off. Choosing a mode turns it on, so you see it right away. The button in the video player turns it on or off too, and `Alt+Shift+F` toggles it from the keyboard. There's also a link to send us feedback if you'd like.
+Clicking Fullorama's icon in your browser toolbar lets you choose Crop or Stretch and turn it on or off. Choosing a mode turns it on, so you see it right away. The button in the video player turns it on or off too, and `Ctrl+Shift+F` (`⌘⇧F` on macOS) toggles it from the keyboard. There's also a link to send us feedback if you'd like.
 
 </details>
 

@@ -72,7 +72,7 @@ describe('generated build output', () => {
     it('both manifests define the toggle shortcut', () => {
         for (const manifest of [chrome, firefox]) {
             const command = manifest.commands?.['toggle-fill'];
-            expect(command?.suggested_key?.default).toBe('Alt+Shift+F');
+            expect(command?.suggested_key?.default).toBe('Ctrl+Shift+F');
             expect(command?.description).toBe('Turn Fullorama on or off');
         }
     });
