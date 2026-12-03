@@ -45,3 +45,12 @@ describe('selectMode', () => {
         expect(store.fillEnabled).toBe(true);
     });
 });
+
+describe('toggleStoredEnabled', () => {
+    it('flips the saved flag without loading state first', async () => {
+        await state.toggleStoredEnabled();
+        expect(store.fillEnabled).toBe(true);
+        await state.toggleStoredEnabled();
+        expect(store.fillEnabled).toBe(false);
+    });
+});

@@ -19,6 +19,14 @@
       "128": "icons/128.png"
     }
   },
+  "commands": {
+    "toggle-fill": {
+      "suggested_key": {
+        "default": "Alt+Shift+F"
+      },
+      "description": "Turn Fullorama on or off"
+    }
+  },
   "background": {
     "service_worker": "background.js"
   },
