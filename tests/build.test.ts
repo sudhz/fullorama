@@ -24,6 +24,10 @@ type Manifest = {
         default_popup?: string;
         default_icon?: Record<string, string>;
     };
+    commands?: Record<string, {
+        suggested_key?: { default?: string };
+        description?: string;
+    }>;
 };
 
 function readManifest(dir: string): Manifest {
@@ -63,6 +67,14 @@ describe('generated build output', () => {
     it('Firefox uses background scripts', () => {
         expect(firefox.background?.scripts).toEqual(['background.js']);
         expect(firefox.background?.service_worker).toBeUndefined();
+    });
+
+    it('both manifests define the toggle shortcut', () => {
+        for (const manifest of [chrome, firefox]) {
+            const command = manifest.commands?.['toggle-fill'];
+            expect(command?.suggested_key?.default).toBe('Ctrl+Shift+F');
+            expect(command?.description).toBe('Turn Fullorama on or off');
+        }
     });
 
     it('Firefox retains its Gecko UUID', () => {

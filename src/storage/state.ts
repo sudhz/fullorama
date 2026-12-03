@@ -64,6 +64,18 @@ export function toggleEnabled(): void {
     saveState();
 }
 
+/**
+ * Flip the persisted on/off flag from another context, such as the background
+ * keyboard shortcut. This context's cached `enabled` value is left alone;
+ * content scripts pick the change up through `onStorageChange`.
+ */
+export async function toggleStoredEnabled(): Promise<void> {
+    const result = await extensionApi.storage.local.get([ENABLED_KEY]);
+    await extensionApi.storage.local.set({
+        [ENABLED_KEY]: result[ENABLED_KEY] !== true,
+    });
+}
+
 export function onStorageChange(
     cb: () => void,
 ): void {
